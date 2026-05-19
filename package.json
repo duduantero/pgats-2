@@ -1,0 +1,16 @@
+{
+  "name": "pgats-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ServicosPagamento.js",
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  },
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
